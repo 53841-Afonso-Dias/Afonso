@@ -1,0 +1,20 @@
+package Projeto;
+
+public class Estacionamento extends Piso {
+
+    private String idEstacionamento;
+    private int numeroLugares;
+    private String tipoEstacionamento;
+
+    public Estacionamento (String idEstacionamento, int numeroLugares, String tipoEstacionamento) {
+
+        super();
+        this.idEstacionamento = idEstacionamento;
+        this.numeroLugares = numeroLugares;
+        this.tipoEstacionamento = tipoEstacionamento;
+    }
+    
+    public String toString() {
+        return " Estacionamento " + idEstacionamento + " com " + numeroLugares + " lugares e do tipo " + tipoEstacionamento + ".";
+    }
+}
